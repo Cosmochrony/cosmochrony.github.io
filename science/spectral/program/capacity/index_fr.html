@@ -4,15 +4,17 @@
   <meta charset="utf-8"/>
   <link rel="icon" href="/favicon.svg" sizes="any" type="image/svg+xml">
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <title>Fonctionnelle de Capacité Spectrale et Maximalité Polyédrique Binaire | Cosmochrony</title>
+  <title>Capacité spectrale des graphes de Cayley finis | Cosmochrony</title>
   <meta name="description"
-    content="Admissibilité spectrale globale via capacité de Peter-Weyl, pénalisation des interférences,
-dominance des revêtements binaires pour d=6,12,24 et conjecture de maximalité polyédrique binaire."/>
+    content="Capacité spectrale des graphes de Cayley finis : agrégation de Peter-Weyl des fenêtres
+    d’admissibilité, surplus de relèvement central démontré et contre-exemples réfutant la maximalité
+    polyédrique binaire."/>
   <link rel="alternate" hreflang="en" href="https://cosmochrony.org/science/spectral/program/capacity/"/>
   <meta name="robots" content="index,follow"/>
-  <meta property="og:title" content="Fonctionnelle de Capacité Spectrale et Maximalité Polyédrique Binaire"/>
+  <meta property="og:title" content="Capacité spectrale des graphes de Cayley finis"/>
   <meta property="og:description"
-    content="Analyse spectrale montrant la dominance des groupes polyédriques binaires via pénalisation des interférences."/>
+    content="Version 3.0 : la capacité spectrale ne sélectionne pas les groupes polyédriques binaires ;
+    un revêtement double dépasse son propre quotient d’un surplus spinoriel positif."/>
   <meta property="og:type" content="website"/>
   <meta property="og:url"
     content="https://cosmochrony.org/science/spectral/program/capacity/"/>
@@ -38,9 +40,9 @@ dominance des revêtements binaires pour d=6,12,24 et conjecture de maximalité 
         </svg>
       </a>
       <div>
-        <h1>Fonctionnelle de Capacité Spectrale et Conjecture de Maximalité Polyédrique Binaire</h1>
+        <h1>Capacité spectrale des graphes de Cayley finis : surplus de relèvement central et échec de la maximalité polyédrique binaire</h1>
         <p class="subtitle">
-          Du principe d’admissibilité local à un ordre global des structures de groupes finis.
+          L’agrégation de Peter–Weyl des fenêtres d’admissibilité, et ce qu’elle ne sélectionne pas.
         </p>
       </div>
     </div>
@@ -51,30 +53,35 @@ dominance des revêtements binaires pour d=6,12,24 et conjecture de maximalité 
   </div>
 </header>
 <main class="wrap">
-  <section class="note" role="note" data-release-version="2.1">
-    <strong>Publication Zenodo actuelle:</strong> version 2.1 (2026-08-15).
-    <span lang="en">Titre officiel: <i>Spectral Capacity Functional and the Binary-Polyhedral Maximality Conjecture</i>.</span>
+  <section class="note" role="note" data-release-version="3.0">
+    <strong>Publication Zenodo actuelle :</strong> version 3.0 (RELEASE-DATE).
+    <span lang="en">Titre officiel : <i>Spectral Capacity of Finite Cayley Graphs: Central-Lift Surplus and the Failure of Binary-Polyhedral Maximality</i>.</span>
   </section>
   <section class="grid">
     <div class="card">
       <h2>Vue d’ensemble</h2>
       <p>
-        Cet article développe le niveau global du programme d’admissibilité spectrale. La contrainte de flux borné
-        associe à chaque représentation irréductible une fenêtre d’admissibilité proportionnelle à
-        $1/\sqrt{\lambda_\rho}$. La capacité spectrale agrège ces contributions sur tous les secteurs via les
-        multiplicités de Peter--Weyl.
+        La contrainte locale de flux borné du programme d’admissibilité spectrale associe à chaque
+        secteur d’un graphe de Cayley fini une fenêtre d’admissibilité proportionnelle à
+        $1/\sqrt{\lambda}$. La capacité spectrale agrège ces fenêtres sur tous les secteurs, avec les
+        multiplicités de Peter–Weyl, et les variantes pénalisées $C_0$ et $C_\alpha$ retirent les
+        secteurs alignés de façon constructive avec l’ensemble générateur.
       </p>
       <p>
-        L’agrégation naïve est biaisée par l’alignement constructif : les secteurs avec $\mu_\rho>0$ voient leur valeur
-        propre artificiellement réduite, ce qui gonfle leur contribution. Les fonctionnelles pénalisées $C_0$ et
-        $C_\alpha$ implémentent globalement le principe d’absence de sélection prématurée.
+        Les versions 1.0 à 2.1 affirmaient que les groupes polyédriques binaires maximisent la
+        capacité pénalisée à valence fixée. La version 3.0 recalcule toutes les valeurs par
+        diagonalisation explicite du laplacien de Cayley et retire ces énoncés : la capacité n’est pas
+        bornée à valence fixée, et elle ne distingue ni $Q_8$, ni $2O$, ni $2I$.
       </p>
       <p>
-        Le résultat principal établit la dominance des revêtements binaires pour $d \in \{6,12,24\}$ par calcul
-        explicite des tables de caractères. Le cas général est formulé comme une conjecture.
+        Il reste un énoncé exact sur les revêtements doubles : un groupe binaire a la capacité de son
+        propre quotient dans SO(3), muni du multi-ensemble générateur image, augmentée d’un surplus
+        spinoriel strictement positif.
       </p>
       <div class="note">
-        <strong>Statut.</strong> Résultat démontré algébriquement pour $d=6,12,24$.
+        <strong>Statut.</strong> Surplus de relèvement central démontré ; maximalité polyédrique
+        binaire réfutée. La capacité spectrale, telle qu’elle est définie, ne sélectionne pas les
+        groupes polyédriques binaires.
       </div>
     </div>
     <aside class="card">
@@ -90,11 +97,11 @@ dominance des revêtements binaires pour d=6,12,24 et conjecture de maximalité 
         </div>
         <div class="kv">
           <div class="k">Résultat</div>
-          <div class="v">Dominance binaire pour $d=6,12,24$</div>
+          <div class="v">Surplus de relèvement central ; maximalité réfutée</div>
         </div>
         <div class="kv">
           <div class="k">Méthode</div>
-          <div class="v">Capacité spectrale, tables de caractères</div>
+          <div class="v">Spectres de Cayley complets par diagonalisation, tables de caractères</div>
         </div>
       </div>
     </aside>
@@ -103,87 +110,75 @@ dominance des revêtements binaires pour d=6,12,24 et conjecture de maximalité 
     <h2>Contributions principales</h2>
     <ul>
       <li>
-        <strong>Fonctionnelle de capacité globale :</strong> l’article définit
-        $C(G,S)=\sum_{\rho,\lambda_\rho>0}(\dim\rho)^2/\sqrt{\lambda_\rho}$
-        comme l’agrégat de Peter–Weyl des fenêtres d’admissibilité locales.
+        <strong>Fonctionnelle de capacité :</strong>
+        $C(G,S)=\sum_{\lambda>0}1/\sqrt{\lambda}$ sur le spectre du laplacien de Cayley, égale à
+        $\sum_{\rho,\lambda_\rho>0}(\dim\rho)^2/\sqrt{\lambda_\rho}$ lorsque $S$ est une réunion de
+        classes de conjugaison.
       </li>
       <li>
-        <strong>Forme globale de A3 :</strong> l’alignement constructif avec $\mu_\rho>0$ est
-        identifié comme une inflation spectrale artificielle, que la fonctionnelle pénalisée
-        $C_\alpha$ supprime.
+        <strong>Variantes pénalisées :</strong> $C_0$ et $C_\alpha$ retirent les valeurs propres
+        $\lambda&lt;d$ (alignement constructif). La pénalité est motivée par l’axiome d’absence de
+        sélection prématurée, sans en être déduite.
       </li>
       <li>
-        <strong>Dominance des revêtements binaires :</strong> pour $d\in\{6,12,24\}$, les groupes
-        binaires dominent leurs concurrents quotients canoniques dans SO(3) au niveau de $C_\alpha$ non
-        normalisée.
+        <strong>Décomposition par relèvement central (démontrée) :</strong> pour une extension
+        centrale de degré deux et un ensemble générateur du revêtement,
+        $C_\alpha(\widetilde G,\widetilde S)=C_\alpha(G,\pi(\widetilde S))+C_\alpha^{-}$ avec
+        $C_\alpha^{-}&gt;0$.
       </li>
       <li>
-        <strong>Identité bosonique :</strong> les secteurs bosoniques d’un groupe binaire
-        reproduisent exactement la capacité de son quotient dans SO(3).
+        <strong>Formes closes :</strong> le surplus vaut $4\sqrt3$ pour $2O$ au-dessus de $S_4$ en
+        $d=12$ (chaque 4-cycle compté deux fois), et $24e^{-6\alpha}/\sqrt{18}+36/\sqrt{28}$ pour
+        $2I$ au-dessus de $A_5$ en $d=24$.
       </li>
       <li>
-        <strong>Surplus fermionique :</strong> la dominance stricte provient entièrement de
-        contributions spinorielles positives absentes du quotient dans SO(3).
-      </li>
-      <li>
-        <strong>Exclusion dicyclique :</strong> les groupes diédraux binaires sont exclus
-        structurellement par la géométrie anisotrope des axes de demi-tour et l’identité adjointe
-        $\widehat A_{\rm adj}=2M-I$.
+        <strong>Tables reproductibles :</strong> chaque valeur provient d’un script qui construit
+        chaque groupe et diagonalise son laplacien de Cayley ; l’ancien script, saisi à la main, est
+        remplacé.
       </li>
     </ul>
   </section>
   <section class="card">
-    <h2>Mécanisme de maximalité vérifié</h2>
-    <p>
-      La preuve algébrique sépare chaque groupe binaire en secteurs bosonique et fermionique. La partie
-      bosonique descend au quotient dans SO(3) et contribue exactement la même capacité. La différence entre
-      le groupe binaire et son quotient est donc portée entièrement par le surplus fermionique.
-    </p>
+    <h2>Pourquoi la maximalité échoue</h2>
     <ul>
       <li>
-        En $d=6$, $Q_8$ est fixé par la rigidité de Gram et constitue l’unique cas neutre orthogonal.
+        En $d=6$, $Q_8$, $D_4$ et $\mathbb{Z}_8$ ont le même spectre laplacien, et le groupe
+        diédral binaire $\mathrm{Dic}_3$ a une capacité supérieure à celle de $Q_8$ pour tout
+        $\alpha$.
       </li>
       <li>
-        En $d=12$, $2O$ domine $S_4$, avec un surplus fermionique constant
-        $C_\alpha^{\mathrm{ferm}}(2O)=4\sqrt{3}$.
+        À toute valence fixée, la capacité des groupes cycliques croît sans borne avec leur ordre
+        (démontré) : aucun groupe ne la maximise.
       </li>
       <li>
-        En $d=24$, $2I$ domine $A_5$, avec un surplus positif
-        $C_\alpha^{\mathrm{ferm}}(2I)=24/\sqrt{18+6\alpha}+36/\sqrt{28}$.
+        En $d=24$, $A_5$ dépasse $2I$ en capacité normalisée pour tout $\alpha\geq 0{,}25$, et
+        $\mathbb{Z}_{120}$ dépasse $2I$ pour tout $\alpha$.
+      </li>
+      <li>
+        Parmi les ensembles générateurs neutres de taille six, les groupes diédraux binaires
+        dépassent tous ceux de $2I$.
       </li>
     </ul>
   </section>
   <section class="card">
     <h2>Interprétation</h2>
     <p>
-      Le résultat montre que l’admissibilité globale ne se lit pas sur la seule douceur spectrale
-      brute. Une faible valeur propre causée par un alignement constructif n’est pas une admissibilité
-      véritable : c’est un artefact de la représentation par l’ensemble générateur.
+      La comparaison qui tient oppose un groupe binaire à son propre quotient : les secteurs communs
+      apportent la même capacité, et les secteurs spinoriels ajoutent un surplus positif. Elle ne dit
+      rien des autres groupes de même valence.
     </p>
     <p>
-      La pénalisation rétablit la hiérarchie structurelle : l’admissibilité locale à flux borné, la
-      structure de Heisenberg, le théorème conditionnel de dimension adjointe et la sélection SU(2)
-      fournie pointent vers la même chaîne polyédrique binaire.
-    </p>
-    <p>
-      La propriété de Ramanujan ne maximise pas directement la capacité spectrale. Son rôle est celui
-      d’une condition de cohérence : elle empêche un effondrement pathologique des valeurs propres et
-      garde à l’ordre des capacités un sens structurel.
+      La propriété de Ramanujan borne chaque valeur propre non triviale dans une fenêtre bilatérale ;
+      elle contraint le spectre et ne maximise pas la capacité.
     </p>
   </section>
   <section class="card">
-    <h2>Programme Cosmochrony</h2>
+    <h2>Place dans le programme Cosmochrony</h2>
     <p>
-      Cet article globalise l’analyse d’admissibilité spectrale à un mode. Le résultat local
-      identifiait les secteurs de représentation les plus robustes sous flux borné ; ce travail
-      demande quelles structures de groupes finis entières restent favorisées une fois tous les secteurs
-      agrégés.
-    </p>
-    <p>
-      La conclusion est que le principe d’admissibilité n’est pas seulement local. Il induit un ordre
-      global sur les structures de groupes admissibles, les revêtements binaires obtenant un avantage
-      strict grâce aux secteurs spinoriels tout en conservant la capacité bosonique de leurs quotients
-      dans SO(3).
+      Cet article demande si l’analyse d’admissibilité mode par mode, agrégée sur tous les secteurs,
+      distingue les groupes polyédriques binaires. Pour les fonctionnelles définies ici, ce n’est pas
+      le cas. Là où le programme utilise $2I$, ce groupe est un choix fourni et non un résultat de la
+      capacité spectrale.
     </p>
   </section>
   <section class="card">
@@ -191,8 +186,8 @@ dominance des revêtements binaires pour d=6,12,24 et conjecture de maximalité 
     <p>
       Jérôme Beau.
       <a href="https://doi.org/10.5281/zenodo.18945273" rel="noopener">
-        <i lang="en">Spectral Capacity Functional and the Binary-Polyhedral Maximality
-          Conjecture</i>. Prépublication, Zenodo.
+        <i lang="en">Spectral Capacity of Finite Cayley Graphs: Central-Lift Surplus and the Failure
+          of Binary-Polyhedral Maximality</i>. Prépublication, Zenodo.
       </a>
     </p>
   </section>

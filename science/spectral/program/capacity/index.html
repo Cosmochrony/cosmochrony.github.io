@@ -4,19 +4,19 @@
   <meta charset="utf-8"/>
   <link rel="icon" href="/favicon.svg" sizes="any" type="image/svg+xml">
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <title>Spectral Capacity Functional and Binary-Polyhedral Maximality | Cosmochrony</title>
+  <title>Spectral Capacity of Finite Cayley Graphs | Cosmochrony</title>
   <meta name="description"
-    content="Global spectral admissibility via Peter-Weyl capacity, interference penalisation,
-    binary-cover dominance for d=6,12,24, and the binary-polyhedral maximality conjecture."/>
+    content="Spectral capacity of finite Cayley graphs: Peter-Weyl aggregation of admissibility windows,
+    a proved central-lift surplus, and counterexamples refuting binary-polyhedral maximality."/>
   <link rel="alternate" hreflang="it" href="https://cosmochrony.org/science/spectral/program/capacity/index_it.html"/>
   <link rel="alternate" hreflang="es" href="https://cosmochrony.org/science/spectral/program/capacity/index_es.html"/>
   <link rel="alternate" hreflang="de" href="https://cosmochrony.org/science/spectral/program/capacity/index_de.html"/>
   <link rel="alternate" hreflang="fr" href="https://cosmochrony.org/science/spectral/program/capacity/index_fr.html"/>
   <meta name="robots" content="index,follow"/>
-  <meta property="og:title" content="Spectral Capacity Functional and Binary-Polyhedral Maximality"/>
+  <meta property="og:title" content="Spectral Capacity of Finite Cayley Graphs"/>
   <meta property="og:description"
-    content="A spectral admissibility paper proving binary-cover dominance for d=6,12,24 by
-    character-table computation and formulating the global binary-polyhedral maximality conjecture."/>
+    content="Version 3.0: spectral capacity does not select binary polyhedral groups; a double cover
+    exceeds its own quotient by a positive spinorial surplus."/>
   <meta property="og:type" content="website"/>
   <meta property="og:url" content="https://cosmochrony.org/science/spectral/program/capacity/"/>
   <script type="module">
@@ -40,9 +40,9 @@
         </svg>
       </a>
       <div>
-        <h1>Spectral Capacity Functional and the Binary-Polyhedral Maximality Conjecture</h1>
+        <h1>Spectral Capacity of Finite Cayley Graphs: Central-Lift Surplus and the Failure of Binary-Polyhedral Maximality</h1>
         <p class="subtitle">
-          From local bounded-flux admissibility to a global ordering of finite group structures.
+          Peter–Weyl aggregation of admissibility windows, and what it does not select.
         </p>
       </div>
     </div>
@@ -57,33 +57,34 @@
   </div>
 </header>
 <main class="wrap">
-  <section class="note" role="note" data-release-version="2.1">
-    <strong>Current Zenodo release:</strong> version 2.1 (2026-08-15).
-    <span lang="en">Official title: <i>Spectral Capacity Functional and the Binary-Polyhedral Maximality Conjecture</i>.</span>
+  <section class="note" role="note" data-release-version="3.0">
+    <strong>Current Zenodo release:</strong> version 3.0 (RELEASE-DATE).
+    <span lang="en">Official title: <i>Spectral Capacity of Finite Cayley Graphs: Central-Lift Surplus and the Failure of Binary-Polyhedral Maximality</i>.</span>
   </section>
   <section class="grid">
     <div class="card">
       <h2>Overview</h2>
       <p>
-        This article develops the global layer of the spectral admissibility programme. The local
-        bounded-flux constraint assigns each irreducible sector an admissibility window proportional
-        to $1/\sqrt{\lambda_\rho}$. The spectral capacity functional aggregates those windows over
-        all representation sectors with Peter--Weyl multiplicities.
+        The local bounded-flux constraint of the spectral admissibility programme assigns each
+        sector of a finite Cayley graph an admissibility window proportional to
+        $1/\sqrt{\lambda}$. The spectral capacity aggregates those windows over all sectors, with
+        Peter–Weyl multiplicities, and penalised variants $C_0$ and $C_\alpha$ remove the sectors
+        constructively aligned with the generating set.
       </p>
       <p>
-        The naive aggregate can be distorted by constructive alignment: sectors with
-        $\mu_\rho>0$ have artificially lowered Laplacian eigenvalues and therefore inflated
-        capacity. The paper introduces interference-penalised functionals $C_0$ and $C_\alpha$
-        as the global form of the no-premature-selection admissibility principle.
+        Versions 1.0–2.1 claimed that binary polyhedral groups maximise the penalised capacity at
+        fixed valence. Version 3.0 recomputes every value by explicit diagonalisation of the Cayley
+        Laplacian and withdraws these claims: the capacity is unbounded at fixed valence, and it
+        does not single out $Q_8$, $2O$ or $2I$.
       </p>
       <p>
-        The main theorem proves binary-cover dominance for the verified valences
-        $d \in \{6,12,24\}$ by explicit character-table computation. The general
-        binary-polyhedral maximality statement remains formulated as a precise conjecture.
+        What survives is an exact statement about double covers: a binary group has the capacity
+        of its own SO(3) quotient, with the image generating multiset, plus a strictly positive
+        spinorial surplus.
       </p>
       <div class="note" role="note">
-        <strong>Status.</strong> The dominance result is algebraically proved for the verified
-        valences and conjectured in general.
+        <strong>Status.</strong> Central-lift surplus proved; binary-polyhedral maximality refuted.
+        Spectral capacity, as defined, does not select binary polyhedral groups.
       </div>
     </div>
     <aside class="card">
@@ -102,12 +103,12 @@
           <div class="v"><a href="/LICENSE">CC BY 4.0</a></div>
         </div>
         <div class="kv">
-          <div class="k">Main theorem</div>
-          <div class="v">Binary-cover dominance for $d=6,12,24$</div>
+          <div class="k">Main result</div>
+          <div class="v">Central-lift surplus; maximality refuted</div>
         </div>
         <div class="kv">
           <div class="k">Method</div>
-          <div class="v">Peter--Weyl capacity, character tables, fermionic surplus</div>
+          <div class="v">Full Cayley spectra by diagonalisation, character tables</div>
         </div>
       </div>
     </aside>
@@ -116,83 +117,73 @@
     <h2>Core contributions</h2>
     <ul>
       <li>
-        <strong>Global capacity functional:</strong> the paper defines
-        $C(G,S)=\sum_{\rho,\lambda_\rho>0}(\dim\rho)^2/\sqrt{\lambda_\rho}$
-        as the Peter--Weyl aggregate of local admissibility windows.
+        <strong>Capacity functional:</strong>
+        $C(G,S)=\sum_{\lambda>0}1/\sqrt{\lambda}$ over the Cayley Laplacian spectrum, equal to
+        $\sum_{\rho,\lambda_\rho>0}(\dim\rho)^2/\sqrt{\lambda_\rho}$ when $S$ is a union of
+        conjugacy classes.
       </li>
       <li>
-        <strong>Global form of A3:</strong> constructive alignment with $\mu_\rho>0$ is identified
-        as artificial spectral inflation, and the penalised functional $C_\alpha$ suppresses it.
+        <strong>Penalised variants:</strong> $C_0$ and $C_\alpha$ remove eigenvalues
+        $\lambda&lt;d$ (constructive alignment). The penalty is motivated by the
+        no-premature-selection axiom, not derived from it.
       </li>
       <li>
-        <strong>Binary-cover dominance:</strong> for $d\in\{6,12,24\}$, the binary groups dominate
-        their canonical SO(3)-quotient competitors at the level of unnormalised $C_\alpha$.
+        <strong>Central-lift decomposition (proved):</strong> for a central extension of degree two
+        and a generating set of the cover,
+        $C_\alpha(\widetilde G,\widetilde S)=C_\alpha(G,\pi(\widetilde S))+C_\alpha^{-}$ with
+        $C_\alpha^{-}&gt;0$.
       </li>
       <li>
-        <strong>Bosonic identity:</strong> the bosonic sectors of a binary group reproduce exactly
-        the capacity of its SO(3) quotient.
+        <strong>Closed forms:</strong> the surplus is $4\sqrt3$ for $2O$ over $S_4$ at $d=12$
+        (each four-cycle counted twice), and $24e^{-6\alpha}/\sqrt{18}+36/\sqrt{28}$ for $2I$ over
+        $A_5$ at $d=24$.
       </li>
       <li>
-        <strong>Fermionic surplus:</strong> the strict dominance comes entirely from positive
-        spinorial contributions unavailable in the SO(3) quotient.
-      </li>
-      <li>
-        <strong>Dicyclic exclusion:</strong> binary dihedral groups are excluded structurally through
-        anisotropic half-turn axis geometry and the adjoint identity $\widehat A_{\rm adj}=2M-I$.
+        <strong>Reproducible tables:</strong> every value comes from a script that builds each group
+        and diagonalises its Cayley Laplacian; the earlier hand-typed script is replaced.
       </li>
     </ul>
   </section>
   <section class="card">
-    <h2>Verified maximality mechanism</h2>
-    <p>
-      The algebraic proof separates each binary group into bosonic and fermionic sectors. The
-      bosonic part descends to the SO(3) quotient and contributes exactly the same capacity.
-      The difference between the binary group and its quotient is therefore carried entirely by
-      the fermionic surplus.
-    </p>
+    <h2>Why maximality fails</h2>
     <ul>
       <li>
-        At $d=6$, $Q_8$ is fixed by Gram rigidity and is the unique orthogonal neutral case.
+        At $d=6$, $Q_8$, $D_4$ and $\mathbb{Z}_8$ have the same Laplacian spectrum, and the binary
+        dihedral group $\mathrm{Dic}_3$ has a larger capacity than $Q_8$ for every $\alpha$.
       </li>
       <li>
-        At $d=12$, $2O$ dominates $S_4$, with a constant fermionic surplus
-        $C_\alpha^{\mathrm{ferm}}(2O)=4\sqrt{3}$.
+        At any fixed valence, the capacity of cyclic groups grows without bound with their order
+        (proved), so no group maximises it.
       </li>
       <li>
-        At $d=24$, $2I$ dominates $A_5$, with positive surplus
-        $C_\alpha^{\mathrm{ferm}}(2I)=24/\sqrt{18+6\alpha}+36/\sqrt{28}$.
+        At $d=24$, $A_5$ exceeds $2I$ in normalised capacity for every $\alpha\geq 0.25$, and
+        $\mathbb{Z}_{120}$ exceeds $2I$ for every $\alpha$.
+      </li>
+      <li>
+        Among neutral generating sets of size six, binary dihedral groups exceed every such set of
+        $2I$.
       </li>
     </ul>
   </section>
   <section class="card">
     <h2>Interpretation</h2>
     <p>
-      The result shows that global admissibility cannot be read from raw spectral softness alone.
-      A low eigenvalue caused by constructive alignment is not genuine admissibility; it is an
-      artefact of the generating-set representation.
+      The comparison that holds is between a binary group and its own quotient: the shared sectors
+      contribute the same capacity, and the spinorial sectors add a positive surplus. It says
+      nothing about other groups of the same valence.
     </p>
     <p>
-      Penalisation restores the structural hierarchy: local bounded-flux admissibility, Heisenberg
-      structure, the conditional adjoint-dimension theorem and the supplied SU(2) selection point
-      toward the same binary polyhedral chain.
-    </p>
-    <p>
-      The Ramanujan property is not a direct maximiser of spectral capacity. Its role is to act
-      as a consistency condition, preventing pathological eigenvalue collapse and keeping the
-      capacity ordering structurally meaningful.
+      The Ramanujan property bounds every non-trivial eigenvalue in a two-sided window; it
+      constrains the spectrum and does not maximise the capacity.
     </p>
   </section>
   <section class="card">
     <h2>Relation to the Cosmochrony programme</h2>
     <p>
-      This paper globalises the one-mode spectral admissibility analysis. The earlier local result
-      identified which representation sectors are most robust under bounded flux; this work asks
-      which whole finite group structures remain favoured after all sectors are aggregated.
-    </p>
-    <p>
-      The conclusion is that the admissibility principle is not only local. It induces a global
-      ordering on admissible group structures, with binary covers gaining a strict advantage from
-      spinorial sectors while preserving the bosonic capacity of their SO(3) quotients.
+      This paper asks whether the one-mode admissibility analysis, aggregated over all sectors,
+      singles out binary polyhedral groups. For the functionals defined here it does not. Where the
+      programme uses $2I$, that group is a supplied choice rather than an output of spectral
+      capacity.
     </p>
   </section>
   <section class="card">
@@ -200,8 +191,8 @@
     <p>
       Jérôme Beau.
       <a href="https://doi.org/10.5281/zenodo.18945273" rel="noopener">
-        <i lang="en">Spectral Capacity Functional and the Binary-Polyhedral Maximality
-          Conjecture</i>. Preprint, Zenodo.
+        <i lang="en">Spectral Capacity of Finite Cayley Graphs: Central-Lift Surplus and the Failure
+          of Binary-Polyhedral Maximality</i>. Preprint, Zenodo.
       </a>
     </p>
   </section>

@@ -6,14 +6,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <title>Capacité spectrale des graphes de Cayley finis | Cosmochrony</title>
   <meta name="description"
-    content="Capacité spectrale des graphes de Cayley finis : agrégation de Peter-Weyl des fenêtres
+    content="Capacité spectrale des graphes de Cayley finis : agrégation de Peter-Weyl des fenêtres
     d’admissibilité, surplus de relèvement central démontré et contre-exemples réfutant la maximalité
     polyédrique binaire."/>
   <link rel="alternate" hreflang="en" href="https://cosmochrony.org/science/spectral/program/capacity/"/>
   <meta name="robots" content="index,follow"/>
   <meta property="og:title" content="Capacité spectrale des graphes de Cayley finis"/>
   <meta property="og:description"
-    content="Version 3.0 : la capacité spectrale ne sélectionne pas les groupes polyédriques binaires ;
+    content="Version 3.0 : la capacité spectrale ne sélectionne pas les groupes polyédriques binaires ;
     un revêtement double dépasse son propre quotient d’un surplus spinoriel positif."/>
   <meta property="og:type" content="website"/>
   <meta property="og:url"
@@ -47,7 +47,7 @@
       </div>
     </div>
     <div class="cta">
-      <a class="btn primary" href="https://doi.org/10.5281/zenodo.18945273"> Lire le préprint </a> <a class="btn subtle"
+      <a class="btn primary" href="https://doi.org/10.5281/zenodo.18945273" rel="noopener"> Lire la prépublication </a> <a class="btn subtle"
       href="/science/spectral/program/"> Retour au programme d’admissibilité spectrale </a>
     </div>
   </div>
@@ -71,7 +71,7 @@
         Les versions 1.0 à 2.1 affirmaient que les groupes polyédriques binaires maximisent la
         capacité pénalisée à valence fixée. La version 3.0 recalcule toutes les valeurs par
         diagonalisation explicite du laplacien de Cayley et retire ces énoncés : la capacité n’est pas
-        bornée à valence fixée, et elle ne distingue ni $Q_8$, ni $2O$, ni $2I$.
+        bornée à valence paire fixée, et elle ne distingue ni $Q_8$, ni $2O$, ni $2I$.
       </p>
       <p>
         Il reste un énoncé exact sur les revêtements doubles : un groupe binaire a la capacité de son
@@ -152,11 +152,14 @@
       </li>
       <li>
         À toute valence paire, la capacité des groupes cycliques croît sans borne avec leur ordre
-        (démontré) : aucun groupe ne la maximise.
+        (démontré), même rapportée à leur ordre : aucun groupe ne la maximise.
       </li>
       <li>
-        En $d=24$, $A_5$ dépasse $2I$ en capacité normalisée pour tout $\alpha\geq 0{,}0254$, et
-        $\mathbb{Z}_{120}$ dépasse $2I$ pour tout $\alpha$.
+        En $d=24$, $A_5$ (cinq-cycles) dépasse $2I$ muni de ses éléments d’ordre 10 en capacité
+        normalisée pour tout $\alpha>\alpha^\ast\approx 0{,}02542$, et $\mathbb{Z}_{120}$ dépasse
+        les deux ensembles générateurs de $2I$ formés de classes de conjugaison, pour tout $\alpha$.
+        Un autre ensemble générateur de $2I$ dépasse les deux : la capacité dépend du couple
+        $(G,S)$, et non du seul groupe.
       </li>
       <li>
         Parmi les ensembles générateurs neutres de taille six, certains groupes diédraux binaires

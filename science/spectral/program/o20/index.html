@@ -8,8 +8,8 @@
     A Conditional Threshold-Crossing Template: Algebra Without a Derived Window | Cosmochrony
   </title>
   <meta name="description"
-    content="O20 formulates a conditional threshold-crossing template: given a constant threshold and
-    an exact decreasing power law, crossing within a fixed shell window is algebraically equivalent to
+    content="O20 formulates a conditional threshold-crossing template: given a rank-dependent threshold
+    profile, continuous and non-decreasing on the window, and an exact decreasing power law, crossing within a fixed shell window is algebraically equivalent to
     an exponent interval. The map to a fibre amplitude, the inherited envelope, and the threshold
     itself remain open; the numerical window [7.4,10.6] is not derived."/>
   <link rel="alternate" hreflang="fr"
@@ -18,7 +18,7 @@
   <meta property="og:title"
     content="A Conditional Threshold-Crossing Template: Algebra Without a Derived Window"/>
   <meta property="og:description"
-    content="Given a constant threshold and an exact power law, crossing within a fixed window is
+    content="Given a non-decreasing rank-dependent threshold profile and an exact power law, crossing within a fixed window is
     algebraically equivalent to an exponent interval. The endpoints 7.4 and 10.6 are not derived from
     it &mdash; one is an unsupported finite-q number, the other is imported from the target it was
     meant to explain."/>
@@ -52,8 +52,8 @@
         </h1>
         <p class="subtitle">
           O20 follows <a href="../o19">O19</a> by formulating a threshold-crossing condition for a
-          fibre-level pair observable. Once a constant threshold and an exact power-law decay are
-          separately assumed, crossing within a fixed shell window is algebraically equivalent to an
+          fibre-level pair observable. Once a rank-dependent threshold profile, non-decreasing on the
+          window, and an exact power-law decay are separately assumed, crossing within a fixed shell window is algebraically equivalent to an
           exponent interval &mdash; a real, reusable template. It does not derive the threshold, the
           amplitude map it depends on, or the endpoints $[7.4,10.6]$ themselves.
         </p>
@@ -78,8 +78,8 @@
     </p>
   </section>
 
-  <section class="note" role="note" data-release-version="1.18.1">
-    <strong>Current Zenodo release:</strong> version 1.18.1 (2026-11-22, <a href="https://zenodo.org/record/24448985" rel="noopener">Zenodo record 24448985</a>).
+  <section class="note" role="note" data-release-version="1.19">
+    <strong>Current Zenodo release:</strong> version 1.19 (RELEASE-DATE, <a href="https://zenodo.org/record/RELEASE-RECORD-O20" rel="noopener">Zenodo record RELEASE-RECORD-O20</a>).
     <span lang="en">Official title: <i>Projective Persistence and the Physical Sub-Spectrum: A Dynamical Selection Criterion for the Capacity Exponent</i>.</span>
   </section>
   <section class="grid">
@@ -102,13 +102,16 @@
       <ul>
         <li>a fibre-level pair observable decaying as an exact power law,
           $\sigma_{\mathrm{pair}}(n)=C\,n^{-\delta_{\mathrm{pair}}}$;</li>
-        <li>a constant, $n$-independent threshold $\sigma_{\mathrm{BI}}>0$;</li>
+        <li>a rank-dependent threshold profile $\sigma_{\mathrm{BI}}(n)>0$, continuous and
+          non-decreasing on the window;</li>
         <li>a fixed shell window $1\lt n_0\lt n_1$;</li>
       </ul>
       <p>
-        then the condition that $\sigma_{\mathrm{pair}}$ crosses $\sigma_{\mathrm{BI}}$ inside
-        $[n_0,n_1]$ is algebraically equivalent to $\delta_{\mathrm{pair}}$ lying in an interval
-        determined by $C$, $\sigma_{\mathrm{BI}}$, $n_0$, and $n_1$. This equivalence is correct and is
+        then the condition that $\sigma_{\mathrm{pair}}$ crosses $\sigma_{\mathrm{BI}}(n)$ inside
+        $[n_0,n_1]$ is algebraically equivalent to $\delta_{\mathrm{pair}}$ lying in the interval
+        $\bigl[\log(C/\sigma_{\mathrm{BI}}(n_1))/\log n_1,\ \log(C/\sigma_{\mathrm{BI}}(n_0))/\log n_0\bigr]$,
+        which may be empty; the crossing rank is then unique. Without monotonicity of the profile,
+        these endpoint conditions are sufficient for a crossing but not necessary. This equivalence is correct and is
         the genuine content of the paper. It says nothing, by itself, about which threshold, amplitude,
         or window are physically the right ones.
       </p>
@@ -116,9 +119,10 @@
         On that question O20 supplies two further hypotheses &mdash; a map from rank increments to a
         fibre-level Born&ndash;Infeld amplitude, and the inheritance of the Born&ndash;Infeld modal
         envelope by that fibre observable &mdash; neither of which is derived. The threshold itself is
-        also not intrinsic as written: $A_{\max}=c_{\mathrm{BI}}/\sqrt{\lambda_n}$ depends on $n$, so
-        $\sigma_{\mathrm{BI}}=\Phi(A_{\max})$ is generally an $n$-dependent curve, not the constant used
-        in the crossing formula. As a result the specific numerical interval
+        not intrinsic: the envelope $A_{\max}=c_{\mathrm{BI}}/\sqrt{\lambda_n}$ is itself a hypothesis,
+        conditional on the capacity axiom [A-cap] and on a second-order oscillatory sector, and it
+        depends on $n$, so $\sigma_{\mathrm{BI}}=\Phi(A_{\max})$ is a profile on the cascade window,
+        whose derivation is open. As a result the specific numerical interval
         $\delta_{\mathrm{pair}}\in[7.4,10.6]$ is not derived: its lower endpoint reuses the unsupported
         finite-$q$ number $2\times3.72$, not the exact asymptotic exponent $\delta=3$ that
         <a href="../o12">O12</a> proves, and its upper endpoint is simply imported from the
@@ -157,16 +161,17 @@
       <li>
         <strong>A conditional interval-inversion template:</strong>
         given an exact power-law decay $\sigma_{\mathrm{pair}}(n)=C\,n^{-\delta_{\mathrm{pair}}}$, a
-        positive constant threshold $\sigma_{\mathrm{BI}}$, a fixed shell window $1\lt n_0\lt n_1$, and the
-        matching sign conditions, the statement &ldquo;$\sigma_{\mathrm{pair}}$ crosses
-        $\sigma_{\mathrm{BI}}$ within $[n_0,n_1]$&rdquo; is algebraically equivalent to
-        $\delta_{\mathrm{pair}}$ lying in an explicit interval built from $C$, $\sigma_{\mathrm{BI}}$,
-        $n_0$, $n_1$. This equivalence is correct and reusable as an abstract, explicitly hypothetical
+        positive threshold profile $\sigma_{\mathrm{BI}}(n)$, continuous and non-decreasing on a fixed shell
+        window $1\lt n_0\lt n_1$, and the matching sign conditions, the statement &ldquo;$\sigma_{\mathrm{pair}}$ crosses
+        $\sigma_{\mathrm{BI}}(n)$ within $[n_0,n_1]$&rdquo; is algebraically equivalent to
+        $\delta_{\mathrm{pair}}$ lying in an explicit, possibly empty interval built from $C$,
+        $\sigma_{\mathrm{BI}}(n_0)$, $\sigma_{\mathrm{BI}}(n_1)$, $n_0$, $n_1$, with a unique crossing rank;
+        without monotonicity of the profile, the endpoint conditions are only sufficient. This equivalence is correct and reusable as an abstract, explicitly hypothetical
         ansatz &mdash; independently of whether its inputs are ever sourced.
       </li>
       <li>
         <strong>The crossing-rank form:</strong>
-        under the same hypotheses, the crossing shell is
+        if the profile is constant on the window, the crossing shell is explicit:
         \[
         n^*=\left(\frac{C}{\sigma_{\mathrm{BI}}}\right)^{1/\delta_{\mathrm{pair}}},
         \]
@@ -174,8 +179,8 @@
       </li>
       <li>
         <strong>An explicit list of the hypotheses the template needs:</strong>
-        O20 states, rather than hides, exactly which four ingredients &mdash; the constant threshold,
-        the exact power law, and the two window endpoints &mdash; the equivalence depends on.
+        O20 states, rather than hides, exactly which ingredients &mdash; the threshold profile and its
+        monotonicity, the exact power law, and the two window endpoints &mdash; the equivalence depends on.
       </li>
     </ul>
   </section>
@@ -196,11 +201,11 @@
         neither is derived.
       </li>
       <li>
-        <strong>An intrinsic, constant threshold:</strong>
+        <strong>An intrinsic threshold:</strong>
         $A_{\max}=c_{\mathrm{BI}}/\sqrt{\lambda_n}$ depends on $n$, so
-        $\sigma_{\mathrm{BI}}=\Phi(A_{\max})$ is generally an $n$-dependent curve, not the constant
-        threshold the crossing formula requires &mdash; an internal inconsistency between the two parts
-        of the paper.
+        $\sigma_{\mathrm{BI}}=\Phi(A_{\max})$ is a rank-dependent profile; the envelope is a hypothesis
+        requiring a second-order oscillatory sector, and the derivation of the profile from the capacity
+        axiom [A-cap] is open.
       </li>
       <li>
         <strong>Monotonicity in $n$:</strong>
@@ -231,7 +236,7 @@
       <li><strong>O18:</strong> the Born&ndash;Infeld action is even; this does not derive the fibre
         structure of $\Pi$</li>
       <li><strong>O19:</strong> no pipeline-independent canonical pair observable is constructed</li>
-      <li><strong>O20:</strong> given a constant threshold and an exact power law, crossing within a
+      <li><strong>O20:</strong> given a non-decreasing threshold profile and an exact power law, crossing within a
         fixed window is algebraically equivalent to an exponent interval &mdash; the threshold, the
         amplitude map, and the interval's endpoints are not derived</li>
     </ul>
@@ -246,9 +251,12 @@
   <section class="card">
     <h2>Relation to the Cosmochrony program</h2>
     <p>
-      The programme registry records O20 as: &ldquo;Conditional threshold-crossing template. Given a
-      constant threshold and an exact decreasing power law, crossing within a fixed cascade window is
-      algebraically equivalent to an exponent interval. The map from rank increments to a fibre
+      The programme registry records O20 as: &ldquo;Conditional threshold-crossing template. The threshold
+      $\sigma_{\mathrm{BI}}(n)$ is rank-dependent, inherited from a per-mode amplitude envelope that is
+      conditional on [A-cap] and a second-order oscillatory sector. Given an exact decreasing power law
+      and a continuous non-decreasing threshold profile, crossing within a fixed cascade window is
+      algebraically equivalent to an exponent interval with endpoints set by the profile at the window
+      ends; without monotonicity those endpoint conditions are only sufficient. The map from rank increments to a fibre
       amplitude, the inherited Born&ndash;Infeld envelope, and the threshold itself are open; the
       numerical interval $[7.4,10.6]$ is not derived&rdquo; (structural).
     </p>
@@ -287,8 +295,8 @@
         a derivation that the fibre observable inherits the Born&ndash;Infeld modal envelope
       </li>
       <li>
-        an intrinsic, $n$-independent threshold, replacing the currently $n$-dependent
-        $\sigma_{\mathrm{BI}}=\Phi(A_{\max})$
+        a derivation of the threshold profile $\sigma_{\mathrm{BI}}(n)=\Phi(A_{\max})$ from the capacity
+        axiom [A-cap]
       </li>
       <li>
         a sourced value of the decay exponent, in place of the unsupported finite-$q$ number

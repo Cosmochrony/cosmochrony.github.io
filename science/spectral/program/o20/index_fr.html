@@ -8,8 +8,8 @@
     Un modèle conditionnel de franchissement de seuil : algèbre sans fenêtre dérivée | Cosmochronie
   </title>
   <meta name="description"
-    content="O20 formule un modèle conditionnel de franchissement de seuil : étant donné un seuil constant
-    et une loi de puissance décroissante exacte, le franchissement à l'intérieur d'une fenêtre de coquilles
+    content="O20 formule un modèle conditionnel de franchissement de seuil : étant donné un profil de seuil
+    dépendant du rang, continu et croissant au sens large sur la fenêtre, et une loi de puissance décroissante exacte, le franchissement à l'intérieur d'une fenêtre de coquilles
     fixe est algébriquement équivalent à un intervalle d'exposant. L'application vers une amplitude de
     fibre, l'enveloppe héritée, et le seuil lui-même restent ouverts ; la fenêtre numérique [7.4,10.6]
     n'est pas dérivée."/>
@@ -19,7 +19,7 @@
   <meta property="og:title"
     content="Un modèle conditionnel de franchissement de seuil : algèbre sans fenêtre dérivée"/>
   <meta property="og:description"
-    content="Étant donné un seuil constant et une loi de puissance exacte, le franchissement à
+    content="Étant donné un profil de seuil croissant au sens large dépendant du rang et une loi de puissance exacte, le franchissement à
     l'intérieur d'une fenêtre fixe est algébriquement équivalent à un intervalle d'exposant. Les
     extrémités 7.4 et 10.6 n'en sont pas dérivées &mdash; l'une est un nombre à q fini non étayé,
     l'autre est importée de la cible qu'elle était censée expliquer."/>
@@ -53,8 +53,9 @@
         </h1>
         <p class="subtitle">
           O20 fait suite à <a href="../o19">O19</a> en formulant une condition de franchissement de
-          seuil pour un observable de paire au niveau fibre. Une fois qu'un seuil constant et une
-          décroissance exacte en loi de puissance sont supposés séparément, le franchissement à
+          seuil pour un observable de paire au niveau fibre. Une fois qu'un profil de seuil dépendant du
+          rang, croissant au sens large sur la fenêtre, et une décroissance exacte en loi de puissance
+          sont supposés séparément, le franchissement à
           l'intérieur d'une fenêtre de coquilles fixe est algébriquement équivalent à un intervalle
           d'exposant &mdash; un modèle réel et réutilisable. Il ne dérive ni le seuil, ni l'application
           d'amplitude dont il dépend, ni les extrémités $[7.4,10.6]$ elles-mêmes.
@@ -80,8 +81,8 @@
     </p>
   </section>
 
-  <section class="note" role="note" data-release-version="1.18.1">
-    <strong>Publication Zenodo actuelle :</strong> version 1.18.1 (2026-11-22, <a href="https://zenodo.org/record/24448985" rel="noopener">notice Zenodo 24448985</a>).
+  <section class="note" role="note" data-release-version="1.19">
+    <strong>Publication Zenodo actuelle :</strong> version 1.19 (RELEASE-DATE, <a href="https://zenodo.org/record/RELEASE-RECORD-O20" rel="noopener">notice Zenodo RELEASE-RECORD-O20</a>).
     <span lang="en">Titre officiel: <i>Projective Persistence and the Physical Sub-Spectrum: A Dynamical Selection Criterion for the Capacity Exponent</i>.</span>
   </section>
   <section class="grid">
@@ -104,13 +105,17 @@
       <ul>
         <li>un observable de paire au niveau fibre décroissant en loi de puissance exacte,
           $\sigma_{\mathrm{pair}}(n)=C\,n^{-\delta_{\mathrm{pair}}}$ ;</li>
-        <li>un seuil constant, indépendant de $n$, $\sigma_{\mathrm{BI}}>0$ ;</li>
+        <li>un profil de seuil dépendant du rang $\sigma_{\mathrm{BI}}(n)>0$, continu et croissant au
+          sens large sur la fenêtre ;</li>
         <li>une fenêtre de coquilles fixe $1\lt n_0\lt n_1$ ;</li>
       </ul>
       <p>
-        alors la condition selon laquelle $\sigma_{\mathrm{pair}}$ franchit $\sigma_{\mathrm{BI}}$ à
+        alors la condition selon laquelle $\sigma_{\mathrm{pair}}$ franchit $\sigma_{\mathrm{BI}}(n)$ à
         l'intérieur de $[n_0,n_1]$ est algébriquement équivalente au fait que $\delta_{\mathrm{pair}}$
-        appartient à un intervalle déterminé par $C$, $\sigma_{\mathrm{BI}}$, $n_0$, et $n_1$. Cette
+        appartient à l'intervalle
+        $\bigl[\log(C/\sigma_{\mathrm{BI}}(n_1))/\log n_1,\ \log(C/\sigma_{\mathrm{BI}}(n_0))/\log n_0\bigr]$,
+        éventuellement vide ; le rang de franchissement est alors unique. Sans monotonie du profil, ces
+        conditions aux extrémités suffisent à un franchissement mais ne sont pas nécessaires. Cette
         équivalence est correcte et constitue le contenu véritable de l'article. Elle ne dit rien, en
         elle-même, sur le seuil, l'amplitude, ou la fenêtre qui seraient physiquement les bons.
       </p>
@@ -118,10 +123,11 @@
         Sur cette question, O20 fournit deux hypothèses supplémentaires &mdash; une application des
         incréments de rang vers une amplitude de Born&ndash;Infeld au niveau fibre, et l'héritage de
         l'enveloppe modale de Born&ndash;Infeld par cet observable de fibre &mdash; dont aucune n'est
-        dérivée. Le seuil lui-même n'est pas non plus intrinsèque tel qu'il est écrit :
-        $A_{\max}=c_{\mathrm{BI}}/\sqrt{\lambda_n}$ dépend de $n$, si bien que
-        $\sigma_{\mathrm{BI}}=\Phi(A_{\max})$ est en général une courbe dépendant de $n$, et non la
-        constante utilisée dans la formule de franchissement. En conséquence, l'intervalle numérique
+        dérivée. Le seuil lui-même n'est pas intrinsèque :
+        l'enveloppe $A_{\max}=c_{\mathrm{BI}}/\sqrt{\lambda_n}$ est elle-même une hypothèse,
+        conditionnelle à l'axiome de capacité [A-cap] et à un secteur oscillant du second ordre, et elle
+        dépend de $n$, si bien que $\sigma_{\mathrm{BI}}=\Phi(A_{\max})$ est un profil sur la fenêtre de
+        cascade, dont la dérivation reste ouverte. En conséquence, l'intervalle numérique
         spécifique $\delta_{\mathrm{pair}}\in[7.4,10.6]$ n'est pas dérivé : son extrémité inférieure
         réutilise le nombre à $q$ fini non étayé $2\times3.72$, et non l'exposant asymptotique exact
         $\delta=3$ que <a href="../o12">O12</a> démontre, et son extrémité supérieure est simplement
@@ -161,17 +167,19 @@
       <li>
         <strong>Un modèle conditionnel d'inversion d'intervalle :</strong>
         étant donné une décroissance exacte en loi de puissance
-        $\sigma_{\mathrm{pair}}(n)=C\,n^{-\delta_{\mathrm{pair}}}$, un seuil constant positif
-        $\sigma_{\mathrm{BI}}$, une fenêtre de coquilles fixe $1\lt n_0\lt n_1$, et les conditions de signe
-        correspondantes, l'énoncé selon lequel $\sigma_{\mathrm{pair}}$ franchit $\sigma_{\mathrm{BI}}$
+        $\sigma_{\mathrm{pair}}(n)=C\,n^{-\delta_{\mathrm{pair}}}$, un profil de seuil positif
+        $\sigma_{\mathrm{BI}}(n)$, continu et croissant au sens large sur une fenêtre de coquilles fixe
+        $1\lt n_0\lt n_1$, et les conditions de signe correspondantes, l'énoncé selon lequel
+        $\sigma_{\mathrm{pair}}$ franchit $\sigma_{\mathrm{BI}}(n)$
         à l'intérieur de $[n_0,n_1]$ est algébriquement équivalent au fait que $\delta_{\mathrm{pair}}$
-        appartient à un intervalle explicite construit à partir de $C$, $\sigma_{\mathrm{BI}}$, $n_0$,
-        $n_1$. Cette équivalence est correcte et réutilisable comme modèle abstrait, explicitement
+        appartient à un intervalle explicite, éventuellement vide, construit à partir de $C$,
+        $\sigma_{\mathrm{BI}}(n_0)$, $\sigma_{\mathrm{BI}}(n_1)$, $n_0$, $n_1$, avec un rang de franchissement
+        unique ; sans monotonie du profil, les conditions aux extrémités sont seulement suffisantes. Cette équivalence est correcte et réutilisable comme modèle abstrait, explicitement
         hypothétique &mdash; indépendamment du fait que ses entrées soient un jour sourcées.
       </li>
       <li>
         <strong>La forme en rang de franchissement :</strong>
-        sous les mêmes hypothèses, la coquille de franchissement est
+        si le profil est constant sur la fenêtre, la coquille de franchissement est explicite :
         \[
         n^*=\left(\frac{C}{\sigma_{\mathrm{BI}}}\right)^{1/\delta_{\mathrm{pair}}},
         \]
@@ -179,8 +187,8 @@
       </li>
       <li>
         <strong>Une liste explicite des hypothèses requises par le modèle :</strong>
-        O20 énonce, plutôt que de dissimuler, exactement les quatre ingrédients &mdash; le seuil
-        constant, la loi de puissance exacte, et les deux extrémités de la fenêtre &mdash; dont dépend
+        O20 énonce, plutôt que de dissimuler, exactement les ingrédients &mdash; le profil de seuil
+        et sa monotonie, la loi de puissance exacte, et les deux extrémités de la fenêtre &mdash; dont dépend
         l'équivalence.
       </li>
     </ul>
@@ -202,11 +210,11 @@
         toutes deux énoncées comme hypothèses et aucune n'est dérivée.
       </li>
       <li>
-        <strong>Un seuil intrinsèque et constant :</strong>
+        <strong>Un seuil intrinsèque :</strong>
         $A_{\max}=c_{\mathrm{BI}}/\sqrt{\lambda_n}$ dépend de $n$, si bien que
-        $\sigma_{\mathrm{BI}}=\Phi(A_{\max})$ est en général une courbe dépendant de $n$, et non le
-        seuil constant qu'exige la formule de franchissement &mdash; une incohérence interne entre les
-        deux parties de l'article.
+        $\sigma_{\mathrm{BI}}=\Phi(A_{\max})$ est un profil dépendant du rang ; l'enveloppe est une
+        hypothèse qui requiert un secteur oscillant du second ordre, et la dérivation du profil à partir
+        de l'axiome de capacité [A-cap] reste ouverte.
       </li>
       <li>
         <strong>La monotonie en $n$ :</strong>
@@ -240,7 +248,7 @@
         structure de fibre de $\Pi$</li>
       <li><strong>O19 :</strong> aucun observable de paire canonique indépendant du pipeline n'est
         construit</li>
-      <li><strong>O20 :</strong> étant donné un seuil constant et une loi de puissance exacte, le
+      <li><strong>O20 :</strong> étant donné un profil de seuil croissant au sens large et une loi de puissance exacte, le
         franchissement à l'intérieur d'une fenêtre fixe est algébriquement équivalent à un intervalle
         d'exposant &mdash; le seuil, l'application d'amplitude, et les extrémités de l'intervalle ne
         sont pas dérivés</li>
@@ -258,9 +266,12 @@
     <h2>Relation avec le programme Cosmochronie</h2>
     <p>
       Le registre du programme consigne O20 comme suit : &laquo; Modèle conditionnel de
-      franchissement de seuil. Étant donné un seuil constant et une loi de puissance décroissante
-      exacte, le franchissement à l'intérieur d'une fenêtre de cascade fixe est algébriquement
-      équivalent à un intervalle d'exposant. L'application des incréments de rang vers une amplitude
+      franchissement de seuil. Le seuil $\sigma_{\mathrm{BI}}(n)$ dépend du rang, hérité d'une enveloppe
+      d'amplitude par mode conditionnelle à [A-cap] et à un secteur oscillant du second ordre. Étant
+      donné une loi de puissance décroissante exacte et un profil de seuil continu et croissant au sens
+      large, le franchissement à l'intérieur d'une fenêtre de cascade fixe est algébriquement
+      équivalent à un intervalle d'exposant dont les extrémités sont fixées par le profil aux bords de
+      la fenêtre ; sans monotonie, ces conditions aux extrémités sont seulement suffisantes. L'application des incréments de rang vers une amplitude
       de fibre, l'enveloppe héritée de Born&ndash;Infeld, et le seuil lui-même sont ouverts ;
       l'intervalle numérique $[7.4,10.6]$ n'est pas dérivé &raquo; (structurel).
     </p>
@@ -302,8 +313,8 @@
         Born&ndash;Infeld
       </li>
       <li>
-        un seuil intrinsèque, indépendant de $n$, remplaçant le
-        $\sigma_{\mathrm{BI}}=\Phi(A_{\max})$ actuellement dépendant de $n$
+        une dérivation du profil de seuil $\sigma_{\mathrm{BI}}(n)=\Phi(A_{\max})$ à partir de
+        l'axiome de capacité [A-cap]
       </li>
       <li>
         une valeur sourcée de l'exposant de décroissance, à la place du nombre à $q$ fini non étayé

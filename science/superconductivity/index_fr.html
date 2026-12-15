@@ -11,7 +11,7 @@
   <meta property="og:title"
     content="Supraconductivité et frustration réelle : verrouillage de phase projectif"/>
   <meta property="og:description"
-    content="Sélection de symétrie et loi d’échelle de $T_c$ prédisant une symétrie d-onde dans les cuprates et s± dans les nickelates, avec signatures falsifiables."/>
+    content="Sélection de symétrie prédisant une onde d dans les cuprates et une symétrie s± étendue dans les nickelates à couche infinie, avec une relation conditionnelle pour $T_c$ et des signatures falsifiables de symétrie et de désordre."/>
   <meta property="og:type" content="website"/>
   <meta property="og:url" content="https://cosmochrony.org/supraconductivite/"/>
   <script type="module">
@@ -50,7 +50,7 @@
   </div>
 </header>
 <main class="wrap">
-<section class="note" role="note" data-release-version="1.1">1.1 (2026-12-12, <a href="https://zenodo.org/record/25123586">Zenodo 25123586</a>).</section><section class="card"><h2>Grandeurs SI et données du modèle</h2><p>Le porteur de Hopf interne, le dictionnaire de charge q=we et la connexion électromagnétique sur l’espace-temps sont fournis au modèle. La densité volumique est $n_s$ ; pour une couche d’épaisseur $d$ explicitée et non ajustée, la raideur en énergie est $\Upsilon=\hbar^2 d n_s/m^*$. En SI, Maxwell donne $\lambda_L^{-2}=4\mu_0e^2n_s/m^*$. Le critère BKT est $k_BT_c=\pi\Upsilon_R(T_c^-)/2$. La loi $\Upsilon\propto\delta J$ et les rapports calibrés restent conditionnels, sans nouvel ajustement.</p></section>
+<section class="note" role="note" data-release-version="1.2">1.2 (RELEASE-DATE, <a href="https://zenodo.org/record/RELEASE-RECORD-SC">Zenodo RELEASE-RECORD-SC</a>).<p data-correction="sc12-tc-withdrawal"><strong>Corrections de la version 1.2 :</strong> les estimations numériques de $T_c$ pour les nickelates, leur tableau de comparaison, la contrainte sous pression et les seuils qui en découlaient sont retirés, car les rapports de frustration utilisés n’ont pas de source expérimentale. $k_BT_c\sim(\pi/2)\,\delta J f(r_F)$ est conservée comme relation conditionnelle, avec $f$ indéterminée et $r_F$ non mesuré. La prédiction $s^\pm$ étendue est restreinte aux nickelates à couche infinie.</p></section><section class="card"><h2>Grandeurs SI et données du modèle</h2><p>Le porteur de Hopf interne, le dictionnaire de charge q=we et la connexion électromagnétique sur l’espace-temps sont fournis au modèle. La densité volumique est $n_s$ ; pour une couche d’épaisseur $d$ explicitée et non ajustée, la raideur en énergie est $\Upsilon=\hbar^2 d n_s/m^*$. En SI, Maxwell donne $\lambda_L^{-2}=4\mu_0e^2n_s/m^*$. Le critère BKT est $k_BT_c=\pi\Upsilon_R(T_c^-)/2$. La loi $\Upsilon\propto\delta J$ reste conditionnelle, sans nouvel ajustement ; aucune valeur numérique de $T_c$ n’est prédite.</p></section>
   <section class="grid">
     <div class="card">
       <h2>Vue d’ensemble</h2>
@@ -111,11 +111,14 @@
       <li><strong>Sélection de symétrie :</strong> symétrie du gap déterminée par minimisation géométrique sous
         contraintes de réseau.</li>
       <li><strong>Prédictions matérielles :</strong> onde $d_{x^2-y^2}$ dans les <a
-        href="https://fr.wikipedia.org/wiki/Cuprate">cuprates</a>, $s^\pm$ étendue dans les nickelates.
+        href="https://fr.wikipedia.org/wiki/Cuprate">cuprates</a>, $s^\pm$ étendue dans les nickelates à couche infinie, en tension avec certaines observations
+        actuelles.
       </li>
-      <li><strong>Loi d’échelle :</strong> $T_c$ reliée à $\delta$, $J$ et à un proxy expérimental de frustration $r_F$.
+      <li><strong>Loi d’échelle :</strong> relation conditionnelle $k_BT_c\sim(\pi/2)\,\delta J f(r_F)$ ; $f$ est
+        indéterminée et le rapport de frustration $r_F$ n’a pas de valeur mesurée, si bien qu’aucune valeur numérique de
+        $T_c$ n’est prédite.
       </li>
-      <li><strong>Falsifiabilité :</strong> tests expérimentaux via symétrie, rigidité de phase, désordre et pression.
+      <li><strong>Falsifiabilité :</strong> tests expérimentaux via symétrie, rigidité de phase et désordre.
       </li>
     </ul>
   </section>
@@ -135,14 +138,16 @@
   <section class="card">
     <h2>Nickelates : symétrie et tests expérimentaux</h2>
     <p>
-      Les <a href="https://fr.wikipedia.org/wiki/Nick%C3%A9late">nickelates</a> à couche infinie présentent une
-      frustration réduite et partiellement isotropisée. Le cadre prédit alors une symétrie s± étendue plutôt qu’une
-      symétrie d.
+      Les <a href="https://fr.wikipedia.org/wiki/Nick%C3%A9late">nickelates</a> à couche infinie sont supposés présenter
+      une frustration réduite et partiellement isotropisée. Le cadre prédit alors une symétrie s± étendue plutôt qu’une
+      symétrie d. La prédiction ne dit rien du composé bicouche La<sub>3</sub>Ni<sub>2</sub>O<sub>7</sub>.
     </p>
     <p>
-      Cette prédiction implique une sensibilité intermédiaire au désordre non magnétique. La dépendance en pression est
-      contrainte par l’évolution mesurable de $J(P)$ et $r_F(P)$. Une incompatibilité expérimentale invaliderait le
-      mécanisme.
+      Cette prédiction implique une sensibilité intermédiaire au désordre non magnétique. Pour les échantillons à couche
+      infinie examinés, la clause d’un gap sans nœud sur chaque poche est en tension avec certaines mesures de longueur de
+      pénétration et de réponse térahertz ; celles-ci ne départagent pas définitivement l’onde d et un appariement s± entre
+      poches, et n’établissent pas que les critères de réfutation annoncés sont remplis. Ce n’est pas une validation du
+      scénario s±. Aucune prédiction quantitative sous pression n’est faite, puisque $f$ et $r_F(P)$ ne sont pas déterminés.
     </p>
   </section>
   <section class="card">
